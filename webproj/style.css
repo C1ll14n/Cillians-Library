@@ -1,0 +1,191 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: #007bff;
+    /* Navbar background color */
+    color: #fff;
+    /* Text color */
+    padding: 10px 0;
+}
+
+.navbar .container {
+    display: flex;
+    /* Use flexbox for horizontal alignment */
+    justify-content: space-between;
+    /* Space items evenly */
+    align-items: center;
+    /* Center vertically */
+}
+
+.navbar .nav-list {
+    list-style: none;
+    display: flex;
+    /* Ensure items are displayed on the same line */
+    gap: 20px;
+    /* Add space between items */
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    /* Ensures full width of navbar */
+}
+
+.navbar .nav-list li {
+    flex-grow: 1;
+    /* Distribute each item evenly */
+    text-align: center;
+    /* Center the text within each link area */
+}
+
+.navbar .nav-list a {
+    color: #fff;
+    /* White text color */
+    background-color: #007bff;
+    /* Standard blue button background */
+    text-decoration: none;
+    /* Remove underline */
+    font-weight: bold;
+    display: inline-block;
+    /* Ensures block-level behavior within each item */
+    padding: 10px 15px;
+    /* Adds padding around the text */
+    border-radius: 5px;
+    /* Optional: Rounded corners */
+    transition: background-color 0.3s ease;
+    /* Smooth hover effect */
+}
+
+.navbar .nav-list a:hover {
+    background-color: #0056b3;
+    /* Darker blue for hover effect */
+    color: #fff;
+    /* Keep text white on hover */
+}
+
+
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    padding: 10px;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #007bff;
+}
+
+/* Forms */
+form {
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="password"],
+form input[type="email"],
+form input[type="tel"],
+form button {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background: #007bff;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #0056b3;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background: #007bff;
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background: #f4f4f4;
+}
+
+/* Links */
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 20px;
+}

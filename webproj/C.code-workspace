@@ -1,0 +1,71 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Users/Cillian/Desktop/College year 1/Programming/C"
+		},
+		{
+			"path": "../../../../Users/Cillian/Desktop/CollegeYear1"
+		},
+		{
+			"path": "../../../../Users/Cillian/Desktop/CollegeYear1/Programming/C"
+		},
+		{
+			"name": "CillianBlink",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/CillianBlink"
+		},
+		{
+			"name": "leds",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/leds"
+		},
+		{
+			"name": "music",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/music"
+		},
+		{
+			"name": "serialComs",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/serialComs"
+		},
+		{
+			"name": "cheese run",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/cheese run"
+		},
+		{
+			"name": "mapLoad",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/mapLoad"
+		},
+		{
+			"name": "tunes",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/tunes"
+		},
+		{
+			"name": "cheeese",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/cheeese"
+		},
+		{
+			"name": "cheesecheesecheese",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/cheesecheesecheese"
+		},
+		{
+			"name": "assembly",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/assembly"
+		},
+		{
+			"name": "cheesecheesecheesecheese",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/cheesecheesecheesecheese"
+		},
+		{
+			"name": "race",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/race"
+		},
+		{
+			"name": "CheeseRunFinal",
+			"path": "../../../../Users/Cillian/Documents/PlatformIO/Projects/CheeseRunFinal"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"display.h": "c"
+		},
+		"editor.fontFamily": "Consolas"
+	}
+}
